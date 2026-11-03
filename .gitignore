@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+.venv/
+data/build_failures.csv

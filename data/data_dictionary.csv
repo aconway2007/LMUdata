@@ -1,0 +1,68 @@
+column,description
+session_id,Telemetry file stem; unique per recording
+track,
+layout,
+session_type,
+car,
+car_class,
+weather,
+recorded_at_utc,
+lap_number,Game lap counter. Resets per race but NOT per recording; gaps mean unrecorded laps
+lap_index,0-based order of the lap within its recording
+start_ts,Session-clock seconds at lap start
+end_ts,Session-clock seconds at lap end
+lap_time,Game-reported lap time (s); NaN if the game did not time it
+sector1,Sector 1 duration (s)
+sector2,"Sector 2 duration (s), derived from cumulative split"
+sector3,"Sector 3 duration (s), derived from cumulative split"
+valid_time,True if the game reported a positive lap time
+clock_hour,In-game time of day (0-24) at lap start; assumes 1x time scale
+in_pits_start,"Pit state at lap start (0 = on track; nonzero = pit lane/box, codes not fully decoded)"
+pit_state_max,Max pit state seen during the lap; >0 means any pit-lane involvement
+yellow_flag_max,Max Yellow Flag State during the lap (0 = none)
+gear_changes,Number of gear engagements during the lap
+tc_active_pct,Fraction of lap with traction control intervening
+surface_nonzero_pct,Fraction of lap with any wheel on a non-zero surface type (kerbs/off-track; codes not fully decoded)
+impact_count,Number of impact events during the lap
+wheels_detached_max,Max wheels-detached flag during the lap
+tyre_compound_code,Raw tyre compound code at lap start (mapping not decoded)
+g_lat_abs_max,Peak lateral G
+g_long_min,Most negative longitudinal G (peak braking G)
+fuel_start,Fuel level at lap start (L)
+fuel_end,Fuel level at lap end (L)
+ve_start,Virtual energy at lap start (%); NaN where the car has none
+ve_end,Virtual energy at lap end (%)
+soc_start,Hybrid state of charge at lap start (%); NaN on non-hybrid
+soc_end,Hybrid state of charge at lap end (%)
+fuel_used,fuel_start - fuel_end (negative if refuelled)
+wear_mean_start,Mean tyre wear remaining across 4 tyres at lap start (100 = new)
+wear_mean_end,Mean tyre wear remaining at lap end
+wear_min_end,Most worn single tyre at lap end
+wear_loss,wear_mean_start - wear_mean_end (percentage points lost this lap)
+tyre_temp_front_mean,Mean front tyre centre temperature (C)
+tyre_temp_rear_mean,Mean rear tyre centre temperature (C)
+tyre_pressure_front_mean,Mean front tyre pressure (kPa)
+tyre_pressure_rear_mean,Mean rear tyre pressure (kPa)
+brake_temp_front_mean,Mean front brake disc temperature (C)
+brake_temp_rear_mean,Mean rear brake disc temperature (C)
+water_temp_mean,Mean engine water temperature (C)
+oil_temp_mean,Mean engine oil temperature (C)
+track_temp_mean,Mean track temperature (C)
+ambient_temp_mean,Mean ambient temperature (C)
+wind_speed_mean,Mean wind speed (m/s)
+gap_next_median,Median 'Time Behind Next' (s); sign convention unverified. Rough traffic proxy
+gap_next_min,Minimum 'Time Behind Next' over the lap (s)
+lap_distance_m,Distance driven during the lap (m)
+speed_mean,Mean ground speed (km/h)
+speed_max,Top ground speed (km/h)
+throttle_mean,Mean throttle position (%)
+throttle_full_pct,Fraction of lap with throttle >= 95%
+throttle_zero_pct,Fraction of lap with throttle <= 5%
+brake_mean,Mean brake position (%)
+brake_max,Peak brake position (%)
+brake_on_pct,Fraction of lap with brake > 5%
+brake_zone_count,"Number of distinct braking zones (rising edges above 10%, debounced 1s)"
+steering_abs_mean,Mean absolute steering position (%)
+steering_rate_p95,95th percentile steering rate (%/s); higher = busier / less smooth hands
+rpm_mean,Mean engine RPM
+distance_ratio,lap_distance_m / median valid-lap distance for that track layout; far from 1 = partial or shortcut lap
