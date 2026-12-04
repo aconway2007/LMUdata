@@ -54,7 +54,7 @@ def failure_checks(sessions, laps):
         # limits of what is physically possible, not of what is normal
         ("top speed outside 0-400 km/h", (~laps["max_speed_kmh"].between(0, 400)).sum()),
         ("throttle outside 0-100 %", (~laps["avg_throttle_pct"].between(0, 100)).sum()),
-        ("tyre wear outside 0-100 %", (~laps["tyre_wear_start_pct"].between(0, 100)).sum()),
+        ("tyre remaining outside 0-100 %", (~laps["tyre_remaining_start_pct"].between(0, 100)).sum()),
         ("track temperature outside -10 to 70 C", (~laps["track_temp_c"].between(-10, 70)).sum()),
         ("negative fuel level", ((laps["fuel_start_l"] < 0) | (laps["fuel_end_l"] < 0)).sum()),
     ]

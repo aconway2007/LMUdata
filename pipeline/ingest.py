@@ -104,8 +104,10 @@ def ingest_file(path):
             "avg_throttle_pct": lap["Throttle Pos"]["value"].mean(),
             "fuel_start_l": fuel.iloc[0],
             "fuel_end_l": fuel.iloc[-1],
-            # four value columns, one per tyre; average the first reading of the lap
-            "tyre_wear_start_pct": lap["Tyres Wear"].iloc[0].mean(),
+            # four value columns, one per tyre; average the first reading of the lap.
+            # The game calls it "Tyres Wear", but 100 is a new tyre and it falls
+            # as you drive, so it is the amount remaining.
+            "tyre_remaining_start_pct": lap["Tyres Wear"].iloc[0].mean(),
             "track_temp_c": lap["Track Temperature"]["value"].mean(),
             "touched_pits": int((states_during_lap(pits, lap_start, lap_end) > 0).any()),
             "impact_count": int(((impacts["ts"] >= lap_start) & (impacts["ts"] < lap_end) & impacts["value"]).sum()),
