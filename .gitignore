@@ -7,3 +7,6 @@ data/build_failures.csv
 
 # local planning notes, not for the public repo
 PIVOT_TO_TABLEAU.md
+
+# rebuilt by the pipeline
+data/interim/

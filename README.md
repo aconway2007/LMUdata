@@ -20,7 +20,7 @@ it moved to Tableau to focus on SQL and Tableau skills.
 
 | Path | Contents |
 |---|---|
-| `lmu_analyzer/` | Code that reads the raw telemetry files and splits them into laps |
+| `pipeline/` | Data pipeline. The first stage, `python -m pipeline.ingest`, turns raw files into lap and session tables |
 | `data/` | Lap and session tables from an earlier extraction (Parquet) |
 | `archive/streamlit_app/` | The first version, a lap-comparison app (reference only, does not run from here) |
 | `archive/modeling/` | An earlier lap-time modeling exploration: feature extraction and notebooks (reference only) |
