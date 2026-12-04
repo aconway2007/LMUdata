@@ -7,8 +7,9 @@ tables, SQL analysis and a Tableau Public dashboard.
 
 | Stage | State |
 |---|---|
-| Reading the raw telemetry files | Working (being rebuilt into a pipeline) |
-| Cleaning, validation and CSV export | Not started |
+| Reading the raw telemetry files | Working |
+| Cleaning | Working |
+| Validation and CSV export | Not started |
 | SQL analysis | Not started |
 | Tableau dashboard | Not started |
 | Data catalog and documentation | Not started |
@@ -20,7 +21,7 @@ it moved to Tableau to focus on SQL and Tableau skills.
 
 | Path | Contents |
 |---|---|
-| `pipeline/` | Data pipeline. The first stage, `python -m pipeline.ingest`, turns raw files into lap and session tables |
+| `pipeline/` | Data pipeline. `python -m pipeline.ingest` turns raw files into lap and session tables; `python -m pipeline.clean` then fixes values and labels every lap |
 | `data/` | Lap and session tables from an earlier extraction (Parquet) |
 | `archive/streamlit_app/` | The first version, a lap-comparison app (reference only, does not run from here) |
 | `archive/modeling/` | An earlier lap-time modeling exploration: feature extraction and notebooks (reference only) |
