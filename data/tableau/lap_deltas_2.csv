@@ -1,0 +1,155 @@
+session_id,lap_number,lap_time_s
+Algarve International Circuit_P_2026-10-13T19_48_50Z,4,106.098
+Algarve International Circuit_Q_2026-09-23T02_52_05Z,3,105.406
+Algarve International Circuit_Q_2026-10-13T19_57_45Z,4,105.638
+Algarve International Circuit_R_2026-09-23T03_01_23Z,8,105.815
+Algarve International Circuit_R_2026-10-13T20_09_16Z,3,105.769
+Autodromo Enzo e Dino Ferrari_P_2026-08-21T18_16_01Z,2,95.545
+Autodromo Enzo e Dino Ferrari_P_2026-09-11T18_31_56Z,3,93.854
+Autodromo Enzo e Dino Ferrari_P_2026-09-11T18_54_28Z,1,95.142
+Autodromo Enzo e Dino Ferrari_P_2026-09-11T19_05_46Z,3,93.965
+Autodromo Enzo e Dino Ferrari_P_2026-09-11T19_13_44Z,8,94.156
+Autodromo Enzo e Dino Ferrari_P_2026-09-11T21_03_27Z,2,92.182
+Autodromo Enzo e Dino Ferrari_P_2026-09-14T01_02_12Z,7,93.971
+Autodromo Enzo e Dino Ferrari_P_2026-09-14T01_09_09Z,10,96.852
+Autodromo Enzo e Dino Ferrari_P_2026-09-14T01_14_33Z,13,92.432
+Autodromo Enzo e Dino Ferrari_P_2026-09-14T02_31_27Z,4,91.72
+Autodromo Enzo e Dino Ferrari_P_2026-09-23T22_55_23Z,1,100.916
+Autodromo Enzo e Dino Ferrari_P_2026-09-23T23_02_16Z,6,91.629
+Autodromo Enzo e Dino Ferrari_P_2026-09-23T23_09_39Z,2,91.859
+Autodromo Enzo e Dino Ferrari_P_2026-09-24T18_47_17Z,5,91.689
+Autodromo Enzo e Dino Ferrari_P_2026-09-25T15_20_04Z,5,91.541
+Autodromo Enzo e Dino Ferrari_P_2026-09-25T15_28_59Z,9,92.221
+Autodromo Enzo e Dino Ferrari_P_2026-09-25T15_35_51Z,15,91.502
+Autodromo Enzo e Dino Ferrari_P_2026-09-25T15_49_50Z,22,91.125
+Autodromo Enzo e Dino Ferrari_P_2026-09-26T14_58_53Z,9,91.04
+Autodromo Enzo e Dino Ferrari_P_2026-09-26T16_03_50Z,7,91.042
+Autodromo Enzo e Dino Ferrari_Q_2026-09-11T19_28_54Z,3,93.635
+Autodromo Enzo e Dino Ferrari_Q_2026-09-14T01_29_24Z,4,91.395
+Autodromo Enzo e Dino Ferrari_Q_2026-09-26T16_37_49Z,4,90.941
+Autodromo Enzo e Dino Ferrari_R_2026-09-11T19_43_17Z,13,93.732
+Autodromo Enzo e Dino Ferrari_R_2026-09-14T01_42_52Z,14,91.799
+Autodromo Enzo e Dino Ferrari_R_2026-09-26T16_56_29Z,50,91.834
+Autodromo Nazionale Monza_P_2026-07-21T16_54_39Z,3,97.988
+Autodromo Nazionale Monza_P_2026-07-28T01_58_32Z,3,97.781
+Autodromo Nazionale Monza_P_2026-07-28T02_23_54Z,7,98.083
+Autodromo Nazionale Monza_P_2026-08-02T16_03_13Z,2,106.787
+Autodromo Nazionale Monza_P_2026-08-15T02_43_17Z,6,111.481
+Autodromo Nazionale Monza_Q_2026-08-02T16_20_33Z,3,105.468
+Autodromo Nazionale Monza_R_2026-08-02T16_28_21Z,4,105.581
+Circuit de Barcelona_P_2026-09-16T19_38_00Z,5,92.305
+Circuit de Barcelona_P_2026-09-16T19_51_38Z,8,96.117
+Circuit de Barcelona_P_2026-09-16T20_03_21Z,18,91.63
+Circuit de Barcelona_P_2026-09-16T20_41_32Z,5,90.18
+Circuit de Barcelona_P_2026-09-16T21_00_31Z,3,90.608
+Circuit de Barcelona_P_2026-09-22T01_40_39Z,6,103.73
+Circuit de Barcelona_P_2026-09-22T02_01_35Z,2,91.83
+Circuit de Spa-Francorchamps_P_2026-07-30T23_39_01Z,3,141.579
+Circuit de Spa-Francorchamps_P_2026-07-30T23_50_52Z,2,140.954
+Circuit de Spa-Francorchamps_P_2026-07-31T01_58_36Z,2,139.945
+Circuit de Spa-Francorchamps_P_2026-08-28T02_55_30Z,1,129.731
+Circuit de Spa-Francorchamps_P_2026-09-28T17_20_35Z,3,126.282
+Circuit de Spa-Francorchamps_P_2026-11-30T20_33_07Z,1,126.688
+Circuit de Spa-Francorchamps_Q_2026-07-31T02_18_56Z,2,139.294
+Circuit de Spa-Francorchamps_Q_2026-08-11T23_34_09Z,1,141.206
+Circuit de Spa-Francorchamps_Q_2026-08-15T01_03_50Z,2,141.478
+Circuit de Spa-Francorchamps_Q_2026-08-15T01_49_05Z,2,141.655
+Circuit de Spa-Francorchamps_Q_2026-09-28T17_33_23Z,3,124.5
+Circuit de Spa-Francorchamps_R_2026-07-31T02_28_03Z,2,139.951
+Circuit de Spa-Francorchamps_R_2026-08-11T23_43_33Z,2,141.267
+Circuit de Spa-Francorchamps_R_2026-08-15T01_12_41Z,8,140.709
+Circuit de Spa-Francorchamps_R_2026-08-15T01_58_22Z,1,141.578
+Circuit de la Sarthe_P_2026-10-07T00_45_56Z,1,213.0
+Circuit de la Sarthe_P_2026-10-19T20_12_19Z,9,218.058
+Circuit de la Sarthe_P_2026-10-20T00_01_19Z,2,218.786
+Circuit de la Sarthe_P_2026-10-24T12_12_16Z,1,219.115
+Circuit de la Sarthe_P_2026-10-24T12_40_25Z,5,217.713
+Circuit de la Sarthe_P_2026-10-24T12_59_34Z,8,219.525
+Circuit de la Sarthe_P_2026-10-24T23_44_07Z,2,217.635
+Circuit de la Sarthe_Q_2026-08-14T17_03_42Z,1,238.648
+Circuit de la Sarthe_Q_2026-10-12T16_28_48Z,2,207.741
+Circuit de la Sarthe_R_2026-08-14T17_13_16Z,2,239.201
+Circuit de la Sarthe_R_2026-09-17T00_17_42Z,2,211.159
+Circuit de la Sarthe_R_2026-09-17T20_16_53Z,5,209.277
+Circuit de la Sarthe_R_2026-10-12T16_42_44Z,10,208.95
+Circuit de la Sarthe_R_2026-10-24T13_57_06Z,2,218.858
+Circuit de la Sarthe_R_2026-10-24T15_52_19Z,34,218.452
+Circuit de la Sarthe_R_2026-10-25T00_16_38Z,171,217.52
+Circuit de la Sarthe_R_2026-10-25T03_04_57Z,225,217.758
+Circuit de la Sarthe_R_2026-10-25T06_13_49Z,265,218.562
+Circuit of the Americas_P_2026-09-11T18_04_30Z,2,117.397
+Circuit of the Americas_P_2026-09-11T18_20_41Z,9,121.517
+Daytona International Speedway_P_2026-07-29T04_03_06Z,8,95.426
+Daytona International Speedway_P_2026-07-29T04_31_10Z,15,95.282
+Daytona International Speedway_P_2026-07-31T03_00_02Z,1,110.684
+Daytona International Speedway_P_2026-07-31T03_10_33Z,1,110.737
+Daytona International Speedway_P_2026-07-31T03_15_48Z,6,107.29
+Daytona International Speedway_P_2026-08-01T03_12_49Z,1,108.521
+Daytona International Speedway_P_2026-08-17T02_42_43Z,2,95.543
+Daytona International Speedway_P_2026-08-17T02_50_57Z,8,95.561
+Daytona International Speedway_P_2026-08-17T14_27_43Z,2,96.043
+Daytona International Speedway_P_2026-08-17T19_10_41Z,3,95.436
+Daytona International Speedway_P_2026-08-17T21_59_06Z,1,96.725
+Daytona International Speedway_P_2026-08-27T23_16_52Z,2,95.756
+Daytona International Speedway_P_2026-08-27T23_24_36Z,6,94.71
+Daytona International Speedway_P_2026-08-28T03_06_40Z,6,95.01
+Daytona International Speedway_P_2026-08-28T15_31_29Z,7,94.905
+Daytona International Speedway_P_2026-09-22T20_30_47Z,5,94.047
+Daytona International Speedway_P_2026-09-22T20_50_43Z,10,94.141
+Daytona International Speedway_P_2026-09-23T17_06_34Z,6,94.26
+Daytona International Speedway_P_2026-09-23T17_24_00Z,1,95.421
+Daytona International Speedway_P_2026-09-23T17_28_13Z,4,95.017
+Daytona International Speedway_P_2026-09-23T17_32_47Z,7,95.076
+Daytona International Speedway_P_2026-09-23T17_38_23Z,10,98.247
+Daytona International Speedway_P_2026-09-23T17_42_57Z,15,94.547
+Daytona International Speedway_P_2026-09-23T23_46_30Z,2,94.443
+Daytona International Speedway_P_2026-09-24T20_39_56Z,2,94.498
+Daytona International Speedway_Q_2026-07-31T03_28_00Z,4,107.661
+Daytona International Speedway_Q_2026-08-02T16_58_06Z,4,107.663
+Daytona International Speedway_Q_2026-08-17T14_58_59Z,4,95.085
+Daytona International Speedway_Q_2026-08-17T19_28_50Z,2,95.59
+Daytona International Speedway_Q_2026-08-28T15_59_20Z,4,94.273
+Daytona International Speedway_Q_2026-08-28T17_29_06Z,5,94.728
+Daytona International Speedway_Q_2026-09-23T17_58_41Z,2,93.782
+Daytona International Speedway_Q_2026-09-23T23_58_42Z,6,93.598
+Daytona International Speedway_Q_2026-09-24T19_28_42Z,4,93.861
+Daytona International Speedway_Q_2026-09-24T20_58_48Z,6,93.575
+Daytona International Speedway_Q_2026-09-25T16_28_41Z,6,93.863
+Daytona International Speedway_Q_2026-09-25T20_58_40Z,5,93.705
+Daytona International Speedway_Q_2026-09-28T17_58_41Z,6,93.368
+Daytona International Speedway_R_2026-07-31T03_38_32Z,22,107.456
+Daytona International Speedway_R_2026-08-02T17_08_20Z,16,107.485
+Daytona International Speedway_R_2026-08-17T15_11_51Z,25,96.182
+Daytona International Speedway_R_2026-08-17T19_41_49Z,12,95.993
+Daytona International Speedway_R_2026-08-28T17_39_56Z,11,95.357
+Daytona International Speedway_R_2026-09-23T18_13_15Z,10,94.6
+Daytona International Speedway_R_2026-09-24T00_13_09Z,10,94.487
+Daytona International Speedway_R_2026-09-24T19_43_01Z,19,94.213
+Daytona International Speedway_R_2026-09-24T21_12_48Z,20,94.029
+Daytona International Speedway_R_2026-09-25T16_43_10Z,5,94.725
+Daytona International Speedway_R_2026-09-25T17_17_00Z,23,96.306
+Daytona International Speedway_R_2026-09-25T21_13_25Z,11,94.224
+Daytona International Speedway_R_2026-09-28T18_13_03Z,4,94.485
+Lusail International Circuit_P_2026-07-28T02_30_26Z,1,107.592
+Michelin Raceway Road Atlanta_P_2026-09-22T21_01_53Z,1,84.537
+Michelin Raceway Road Atlanta_P_2026-09-22T21_14_20Z,1,87.23
+Michelin Raceway Road Atlanta_P_2026-10-07T00_40_48Z,2,89.74
+Michelin Raceway Road Atlanta_P_2026-10-07T16_51_44Z,14,89.2
+Michelin Raceway Road Atlanta_Q_2026-10-07T17_28_56Z,6,81.305
+Michelin Raceway Road Atlanta_R_2026-10-07T17_40_05Z,13,83.627
+Paul Ricard Circuit_P_2026-08-12T00_20_06Z,1,107.203
+Paul Ricard Circuit_P_2026-08-12T00_32_44Z,1,107.061
+Paul Ricard Circuit_P_2026-12-01T03_40_37Z,2,115.388
+Paul Ricard Circuit_Q_2026-12-01T03_57_56Z,4,112.993
+Paul Ricard Circuit_R_2026-12-01T04_08_56Z,17,111.72
+Sebring International Raceway_P_2026-10-07T18_56_43Z,4,107.815
+Sebring International Raceway_P_2026-10-07T19_08_53Z,10,107.367
+Sebring International Raceway_P_2026-10-07T19_13_39Z,14,107.522
+Silverstone Circuit_P_2026-09-18T18_09_33Z,1,112.544
+Silverstone Circuit_P_2026-09-18T18_20_20Z,8,109.214
+Silverstone Circuit_P_2026-11-30T18_46_08Z,4,106.667
+Silverstone Circuit_P_2026-11-30T19_24_28Z,5,104.902
+Silverstone Circuit_P_2026-11-30T19_53_02Z,9,105.168
+WeatherTech Raceway Laguna Seca_P_2026-07-29T03_25_16Z,5,77.085
+WeatherTech Raceway Laguna Seca_P_2026-07-29T03_44_58Z,1,77.29
+WeatherTech Raceway Laguna Seca_P_2026-08-17T16_58_33Z,5,76.127
